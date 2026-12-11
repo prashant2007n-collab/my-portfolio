@@ -2,3 +2,85 @@ body {
     background-color: #111111;
     color: white;
 }
+
+#home {
+    color: #a78bfa;
+    font-size: 48px;
+
+    padding: 100px 20px;
+    margin-top: 40px;
+}
+
+nav a {
+    color: purple;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 15px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #a78bfa;
+    font-size: 1.2rem;
+
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    padding: 20px;
+    background-color: #1c1c1c;
+    border-radius: 12px;
+}
+
+header{
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    border-bottom: 2px solid transparent;
+    padding-bottom: 5px;
+}
+
+nav a:hover {
+    border-bottom: 2px solid #a78bfa;
+}
+
+#about {
+    width: 100%;
+    max-width: 800px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #a78bfa;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+#about {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-card {
+    background-color: #1c1c1c;
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    box-shadow: 0 0 15px rgba(167, 139, 250, 0.15);
+}
