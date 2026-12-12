@@ -39,7 +39,7 @@ header {
 #home {
     color: #a78bfa;
     padding: 60px 20px;
-    margin-top: 40px 0;
+    margin: 40px 0;
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -70,9 +70,11 @@ header {
     margin-left: 0;
     margin-right: auto; 
     box-shadow: 0 0 15px rgba(167, 139, 250, 0.15);
-    width: 100%;
-    max-width: 800px;
+
+    position: relative;
+    overflow: hidden;
 }
+
 
 h2 {
     color: #a78bfa;
@@ -86,27 +88,52 @@ p {
     line-height: 1.7;
 }
 
-.hero-section {
+.hero-intro {
     font-size: 1rem;
     color: #cccccc;
 }
 
-.developer {
-    font-size: 12px;
-    display: inline-block;
-    font-weight: bold; 
-    box-shadow: 0 0 15px rgba(167, 139, 250, 0.15);
-    padding: 3px;
-    border-radius: 999px;
-    background: #c089f0;
+.hero-subtitle {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 14px;
 }
 
-.game {
-    font-size: 12px;
+.hero-subtitle span {
     display: inline-block;
-    font-weight: bold; 
-    box-shadow: 0 0 15px rgba(167, 139, 250, 0.15);
-    padding: 3px;
+    padding: 8px 16px;
     border-radius: 999px;
-    background: #c089f0;
+
+    background-color: #1c1c1c;
+    color: #c4b5fd;
+
+    border: 1px solid #a78bfa;
+
+    font-weight: bold; 
+    transition: 0.3s ease;
+}
+
+
+.hero-subtitle span:hover {
+    background-color: #a78bfa;
+    color: #111111;
+    transform: translateY(-3px);
+}
+
+#projects {
+    padding: 60px 20px;
+    margin-top: 40px;
+}
+
+.projects-heading {
+    margin-bottom: 30px;
+}
+
+.section-label {
+    color: #a78bfa;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
