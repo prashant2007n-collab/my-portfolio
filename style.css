@@ -294,3 +294,48 @@ p {
     font-weight: bold;
     color: #ffffff;
 }
+
+#contacts {
+    padding: 60px 30px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+#contacts h2 {
+    font-size: 2.8rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+#contacts p {
+    color: #aaaaaa;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.contact-links {
+    margin-top: 20px;
+}
+
+.contact-links a {
+    display: inline;
+    text-decoration: none;
+    color: #c4b5fd;
+    border: 1px solid #a78bfa;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.contact-links a:hover {
+    color:#111111;
+    cursor: pointer;
+    background-color: #a78bfa;
+    font-size: 1.1rem;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(167, 139, 250, 0.2);
+}
+
