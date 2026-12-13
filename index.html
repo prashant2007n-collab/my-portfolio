@@ -48,26 +48,26 @@
 			</div>
 
 			<div class="about-highlights">
-				<div class="highlight-card">
+				<div class="highlight-card" data-image="images/nihon.jpg">
 					<h3>🏆 Achievements</h3>
 					<p>JLPT N4, NCC, Survived India for 17 years</p>
 				</div>
 
-				<div class="highlight-card">
+				<div class="highlight-card" data-image="images/loki.jpg">
 					<h3>🧠 Personality</h3>
 					<p>Curious, Just, Dreamer and Mischeavious</p>
 				</div>
 
-				<div class="highlight-card">
+				<div class="highlight-card" data-image="images/idle.jpg">
 					<h3>🏀 Basketball</h3>
 					<p>Love the game. But i suck.</p>
 				</div>
 				
-				<div class="highlight-card">
+				<div class="highlight-card" data-image="images/bgmi.jpg">
 					<h3>🎮 Ex-BGMI Player</h3>
 					<p>Frozen Solider</p>
 				</div>
-				<div class="highlight-card">
+				<div class="highlight-card" data-image="images/mitsuri.jpg">
 					<h3>🍥 Anime & Manga</h3>
 					<p>Naruto, Death Note, Spy x Family and Demon Slayer.</p>
 				</div>
@@ -147,6 +147,30 @@
 		</footer>
 
 		<script src="script.js"></script>
+		<dialog id="image-popup">
+			<button id="close-popup">x</button>
+			<img id="popup-image" src="" alt="Achievement image">
+		</dialog>
+
+		<script>
+
+    		const cards = document.querySelectorAll(".highlight-card");
+    		const popup = document.getElementById("image-popup");
+    		const popupImage = document.getElementById("popup-image");
+    		const closePopup = document.getElementById("close-popup");
+
+			cards.forEach(card=>{
+				card.addEventListener("click", () => {
+					popupImage.src =card.dataset.image;
+					popup.showModal();
+				});
+			});
+
+			closePopup.addEventListener("click", () => {
+				popup.close();
+			});
+			
+		</script>
 	</body>
 </html>
 
