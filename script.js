@@ -1,15 +1,22 @@
-function changeBackground(image) {
-    const background = document.querySelector(".background-layer");
-
-    background.style.backgroundImage = `url('${image}')`;
-}
-
 const cards = document.querySelectorAll(".highlight-card");
+const popup = document.getElementById("image-popup");
+const popupImage = document.getElementById("popup-image");
+const closePopup = document.getElementById("close-popup")
 
-    cards.forEach(card => {
-        card.addEventListener("click",function() {
-            const selectedBackground = this.dataset.bg;
+cards.forEach(card=>{
+	card.addEventListener("click", () => {
+        const imagePath = card.dataset.image;
 
-            console.log(selectedBackground);
-        });
-    });
+		popupImage.src = imagePath;
+		popup.showModal();
+
+        popupImage.onerror = () => {
+            console.error("Image not fount:", imagePath)
+        }
+	});
+});
+
+closePopup.addEventListener("click", () => {
+	popup.close();
+});
+			

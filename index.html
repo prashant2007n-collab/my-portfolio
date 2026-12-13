@@ -99,6 +99,12 @@
 					</p>
 
 					<div class="project-tags">
+						<a href="https://github.com/prashant2007n-collab/shadow-spine.git"
+						target="_blank"
+						rel="noonpener noreferrer"
+						class="project-link">
+						⌘ Repo ↗
+						</a>
 						<span>GAME</span>
 						<span>PHANTOM</span>
 
@@ -120,6 +126,12 @@
 					</p>
 
 					<div class="project-tags">
+						<a href="https://github.com/prashant2007n-collab/The-Begining.git"
+						target="_blank"
+						rel="noonpener noreferrer"
+						class="project-link">
+						⌘ Repo ↗
+						</a>
 						<span>PYTHON</span>
 						<span>TERMINAL</span>
 					</div>
@@ -146,31 +158,13 @@
 			<a href="#home">Back to Top ↑</a>
 		</footer>
 
-		<script src="script.js"></script>
+		<script src="script.js" defer></script>
 		<dialog id="image-popup">
 			<button id="close-popup">x</button>
 			<img id="popup-image" src="" alt="Achievement image">
 		</dialog>
 
-		<script>
 
-    		const cards = document.querySelectorAll(".highlight-card");
-    		const popup = document.getElementById("image-popup");
-    		const popupImage = document.getElementById("popup-image");
-    		const closePopup = document.getElementById("close-popup");
-
-			cards.forEach(card=>{
-				card.addEventListener("click", () => {
-					popupImage.src =card.dataset.image;
-					popup.showModal();
-				});
-			});
-
-			closePopup.addEventListener("click", () => {
-				popup.close();
-			});
-			
-		</script>
 	</body>
 </html>
 
